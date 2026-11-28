@@ -97,22 +97,7 @@ a{
  margin: 20px;
   color: darkgreen;
 }
-.ND{
-  display: inline;
-}
-#footer{
-  color: gray;
-  position: absolute;
-  bottom: 0px;
-  font-size: 19px;
-}
 @media (min-width: 320px) and (max-width: 480px) and (max-height: 736px){
-  #footer{
-    position: static;
-    text-align: right;
-    margin-top: 40px;
-    font-size: 12px;
-  }
   .socialIcon{
     font-size: 25px;
     width: fit-content;
@@ -127,9 +112,6 @@ a{
   }
   h1{
     font-size: 20px;
-  }
-  h3{
-    font-size: 15px;
   }
   p{
     font-size: 12px;
